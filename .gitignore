@@ -1,0 +1,19 @@
+# Secrets – never commit
+jarvis/credentials.json
+jarvis/token.json
+
+# Face recognition samples (your photos)
+jarvis/engine/auth/samples/
+
+# Python
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+jarvis/__pycache__/
+jarvis/engine/__pycache__/
+jarvis/engine/auth/__pycache__/
+
+# Local DB
+jarvis/jarvis.db
